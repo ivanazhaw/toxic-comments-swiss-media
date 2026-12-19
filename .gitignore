@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# API-Key – niemals hochladen!
+.env
+
+# Daten enthalten Kommentartexte von Nutzern → nur in die Moodle-ZIP, nicht auf GitHub
+data/
+db/
